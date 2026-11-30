@@ -25,8 +25,9 @@ inspired by cem hasimi's "fall" (stippled terrain on black), without its figure 
   decided against it.
 - **Corner text:** small Inter Tight (13px) text one gutter (`clamp(16px, 2.5vw, 40px)`)
   from each edge, always light (the background is always near-black). Top-left is the
-  `<h1>` "MountainLab". Top-right has the public links: Plex (`plex.mountainlab.net`) and
-  Requests (`request.mountainlab.net`). Bottom-left shows the seed as a TF2-style map name
+  `<h1>` "MountainLab". Top-right has the public links: Plex (`plex.mountainlab.net`),
+  Requests (`request.mountainlab.net`) and Skald (`skald.mountainlab.net`, a daily
+  movie-frame guessing game behind its own site password). Bottom-left shows the seed as a TF2-style map name
   (`cp_mountainlab · 62670`); bottom-right says "Refresh for a new range".
 - **Monochrome, always.** One `PALETTE`: off-white for lit slopes, a slightly greyer tone
   for broad bands, dim grey for shade. Per-scene colour palettes were tried and rejected

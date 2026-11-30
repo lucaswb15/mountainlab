@@ -3,6 +3,7 @@ import Mountains from '../components/Mountains';
 const LINKS = [
   { label: 'Plex', href: 'https://plex.mountainlab.net' },
   { label: 'Requests', href: 'https://request.mountainlab.net' },
+  { label: 'Skald', href: 'https://skald.mountainlab.net' },
 ];
 
 export default function Home() {
